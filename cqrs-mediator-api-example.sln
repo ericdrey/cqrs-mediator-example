@@ -1,9 +1,15 @@
 ﻿
 Microsoft Visual Studio Solution File, Format Version 12.00
 # Visual Studio Version 17
-VisualStudioVersion = 17.14.36310.24 d17.14
+VisualStudioVersion = 17.14.36310.24
 MinimumVisualStudioVersion = 10.0.40219.1
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "cqrs-mediator-api-example", "cqrs-mediator-api-example\cqrs-mediator-api-example.csproj", "{3E11686E-7591-4790-A0F4-1A763C456AAE}"
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "cqrs-mediator-api-example", "cqrs-mediator-api-example\cqrs-mediator-api-example.csproj", "{3E11686E-7591-4790-A0F4-1A763C456AAE}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "cqrs-mediator-api-example.Tests", "cqrs-mediator-api-example.Tests\cqrs-mediator-api-example.Tests.csproj", "{293B427F-8418-4471-B2AA-D6E9482D1059}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "API", "API", "{E32CB444-3437-42D6-BFF3-629E899F4BE9}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Tests", "Tests", "{CCCEC7B5-E1D1-4157-A175-D7FE0BD4F805}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -15,9 +21,17 @@ Global
 		{3E11686E-7591-4790-A0F4-1A763C456AAE}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{3E11686E-7591-4790-A0F4-1A763C456AAE}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{3E11686E-7591-4790-A0F4-1A763C456AAE}.Release|Any CPU.Build.0 = Release|Any CPU
+		{293B427F-8418-4471-B2AA-D6E9482D1059}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{293B427F-8418-4471-B2AA-D6E9482D1059}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{293B427F-8418-4471-B2AA-D6E9482D1059}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{293B427F-8418-4471-B2AA-D6E9482D1059}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{3E11686E-7591-4790-A0F4-1A763C456AAE} = {E32CB444-3437-42D6-BFF3-629E899F4BE9}
+		{293B427F-8418-4471-B2AA-D6E9482D1059} = {CCCEC7B5-E1D1-4157-A175-D7FE0BD4F805}
 	EndGlobalSection
 	GlobalSection(ExtensibilityGlobals) = postSolution
 		SolutionGuid = {987AE1F1-7A1A-4C66-BE8E-F85C02F0DDCA}
